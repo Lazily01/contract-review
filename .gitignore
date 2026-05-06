@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+backend-python/__pycache__/
+backend-python/**/__pycache__/
+
+# Build
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# Uploads & Cache
+backend/uploads/
+backend/contracts.json
+backend-python/uploads/
+backend-python/text_cache/
+backend-python/contracts.json
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
